@@ -1,4 +1,4 @@
-## Introduction
+### Introduction
 Apotris features 12 game modes, most of which have sub-modes and options to change up the game-play. Each combination of mode, sub-mode and option has its own leaderboard, excluding the "Level" options. Different starting level selections don't change the leaderboard.
 
 ### Marathon
@@ -62,3 +62,22 @@ Hard drop | 2 per cell
 #### Zone
 Marathon mode also features the **Zone** sub-mode. In this sub-mode you gain the ability to enter Zone by expending meter. During Zone, completed lines don't get immediately cleared and they instead get moved to the bottom of the stack. Zone ends when the meter runs out with a full meter lasting 20 seconds, after which all completed lines get cleared at once potentially yielding clears larger than quads. You gain zone meter by clearing lines, 32 being needed to fill the meter to full. You can activate Zone if you have filled the meter to at least 1/4 full.
 
+### Sprint
+
+### Dig
+
+### Ultra
+
+### Blitz
+
+### Combo
+
+### Survival
+
+### Classic
+
+### Master
+
+### 2P Battles
+
+### Training
