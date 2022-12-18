@@ -46,10 +46,15 @@ Pressing the 'Select' button resets graphics options to their default values.
 
 # Audio
 ### Music
+Adjusts the volume of the music, going from 0 to 10.
 ### SFX
+Adjusts the volume of sound effects, going from 0 to 10.
 ### Announcer
+Toggles the announcer voice.
 ### Playback
+Toggles between 'Cycle' and 'Loop' options, which change what happens after a song ends. 'Cycle' plays a random song, while 'Loop' plays the same song again.
 ### Song List
+Allows you to enter a sub-menu where you can enable or disable specific songs. While having a song selected, that song also plays. You can have only menu songs on if you don't want music during games, or disable all but one song so that you can listen to your favorite song each time.
 
 # Controls
 ### Key Bindings
