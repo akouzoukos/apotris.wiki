@@ -26,14 +26,23 @@ Number | Description
 The 4th palette has a special feature. If the current mode features Levels, the color scheme changes for each one, looping through 10 different schemes. Otherwise, the color scheme is chosen randomly from the 10 schemes and changes when a run (re)starts.
 
 ### Block Edges
+Toggles a white outline around stacked minos.
 ### Light Mode
+Toggles between light and dark modes (dark being the default). In light mode, text is black and backgrounds are off-white. The background gradient remains unchanged unless set to black (0 0 0). Light mode is recommended for non-backlit screens.
 ### Board Effects
+Toggles the board effects that happen when placing a piece or clearing lines.
 ### Clear Style
+Changes how the lines that are getting cleared look.
 ### Place Effect
+Toggles the ripple effect around pieces that were just placed.
 ### Screen Shake
+Adjusts the screen shake amount, going from 0-100%.
 ### Clear Text
+Toggles the text that appears in front of the board when clearing lines.
 ### Previews
+Changes the number of previews which show the up-coming minos. Ranges from 1 to 5.
 ### Reset Graphics
+Pressing the 'Select' button resets graphics options to their default values.
 
 # Audio
 ### Music
