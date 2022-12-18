@@ -10,8 +10,21 @@ Changes the look of the tetro**mino**s. The options from left to right are: C5 -
 ### Ghost Piece
 Changes the look of the ghost piece (a shadow that shows where the current mino will drop). Option 5 disables the ghost piece all-together.
 ### Frame Color
-
+Changes the color used for the frame of the board, next and previews. Colors 1-7 use the same colors as the 7 minos, and color 8 is white.
 ### Palette
+The palette is the color "theme" used.
+Number | Description
+-------|------------
+1 | SRS Colors
+2 | SRS Colors but less saturated 
+3 | Gameboy Colors
+4 | NES Colors
+5 | Monochrome
+6 | ARS Colors
+7 | ARS Colors but less saturated
+
+The 4th palette has a special feature. If the current mode features Levels, the color scheme changes for each one, looping through 10 different schemes. Otherwise, the color scheme is chosen randomly from the 10 schemes and changes when a run (re)starts.
+
 ### Block Edges
 ### Light Mode
 ### Board Effects
