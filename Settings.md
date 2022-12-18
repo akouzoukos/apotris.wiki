@@ -1,4 +1,4 @@
-## Graphics
+# Graphics
 ### Toggle Options
 ### Background
 ### Grid
@@ -16,21 +16,21 @@
 ### Previews
 ### Reset Graphics
 
-## Audio
+# Audio
 ### Music
 ### SFX
 ### Announcer
 ### Playback
 ### Song List
 
-## Controls
+# Controls
 ### Key Bindings
 ### A+B to Hold
 ### Quick Reset
 ### Rumble
 ### Reset Controls
 
-## Handling
+# Handling
 ### Auto Repeat Delay
 ### Auto Repeat Rate
 ### Soft Drop Speed
@@ -41,4 +41,4 @@
 ### Initial Holding
 ### Initial Rotation
 
-## Skin Editor
+# Skin Editor
