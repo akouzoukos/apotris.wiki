@@ -58,14 +58,30 @@ Allows you to enter a sub-menu where you can enable or disable specific songs. W
 
 # Controls
 ### Key Bindings
+Here you can change the button bound to each action in the game. The actions are listed on the left, with the corresponding button on the right. Pressing A will make the game wait for the next button press, binding that button to the selected action. Pressing START will cancel the rebinding, and as such the START key can't be bound to actions. The same button can't be bound to more than one action.
 ### A+B to Hold
+Toggles the ability to hold by pressing the A and B buttons at the same time. Useful for devices with limited or hard to reach buttons.
 ### Quick Reset
+Changes the Quick reset type between 'press' and 'hold', meaning that you either have to hold or press the L and R buttons to quick reset.
 ### Rumble
+Adjusts rumble intensity. Apotris supports 2 types of rumble: built-in cartridge rumble and Gamecube's **G**ame**B**oy**P**layer rumble (emulators mostly use this one). The GBP rumble requires a splash screen to be shown when the game boots, so a restart is necessary to enable it.
 ### Reset Controls
+Resets the bindings to the default buttons.
 
 # Handling
-### Auto Repeat Delay
-### Auto Repeat Rate
+### Auto Repeat Delay (DAS)
+Adjusts how you have to hold a button before it starts Auto Repeating.
+
+Name | Frames | Milliseconds
+-----|--------|------ 
+SLOW | 16f | 267ms
+MID  | 11f | 183ms
+FAST | 9f  | 150ms
+V(ERY) FAST| 8f | 133ms
+
+If you aren't covered by the options above, you can set a specific frame value by pressing Left while on the 'SLOW' option.
+
+### Auto Repeat Rate (ARR)
 ### Soft Drop Speed
 ### Delay Soft Drop
 ### Drop Protection
@@ -73,5 +89,6 @@ Allows you to enter a sub-menu where you can enable or disable specific songs. W
 ### Disable Diagonals
 ### Initial Holding
 ### Initial Rotation
+### Initial System
 
 # Skin Editor
