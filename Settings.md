@@ -82,13 +82,50 @@ V(ERY) FAST| 8f | 133ms
 If you aren't covered by the options above, you can set a specific frame value by pressing Left while on the 'SLOW' option.
 
 ### Auto Repeat Rate (ARR)
+Adjusts how often Auto Repeat fires. 
+
+Name | Frames | Milliseconds
+-----|--------|------ 
+SLOW | 3f | 50ms
+MID  | 2f | 33ms
+FAST | 1f  | 17ms
+V(ERY) FAST| 0.5f | 8ms
+INSTANT | 0f | 0ms
+
 ### Soft Drop Speed
+Adjusts how often the current mino moves down when holding Down. 
+
+Name | Frames | Milliseconds
+-----|--------|------ 
+SLOW | 3f | 50ms
+MID  | 2f | 33ms
+FAST | 1f  | 17ms
+V(ERY) FAST| 0.5f | 8ms
+INSTANT | 0f | 0ms
+
+It should be noted that this movement is added on top of gravity.
+
 ### Delay Soft Drop
+Toggles DAS for soft drop. If it is set to off, pressing down will make the current mino start dropping instantly.
+
 ### Drop Protection
+Locks Hard Dropping twice in a row (no other actions in between) for the specified number of frames. Very useful for devices with unreliable d-pads which cause accidental double presses.
 ### Directional Delay
+Toggles the resetting of DAS when changing directions (e.g. from left to right). Necessary when playing with correct finesse on devices where you can press Left and Right at the same time.
 ### Disable Diagonals
-### Initial Holding
-### Initial Rotation
+Changes how diagonals are handled by the game. There are 3 options: OFF, SOFT, and STRICT. Setting this to 'STRICT' makes the game ignore diagonal directions on the d-pad, registering only the first button pressed. If the setting is set to 'SOFT', buttons that are held get registered when the first one is released. 'OFF' allows both buttons in a diagonal press to be registered at the same time. If you are  having issues with bad d-pads that cause accidental diagonals, experiment with this setting.
 ### Initial System
+Initial holding/rotation are settings which allow you to input those actions before the a mino spawns. This allows you to utilize time which would normally be wasted. There are two different systems you can pick: Type A and Type B.
+
+Type A: The initial system gets activated when a button is held when a piece spawns.
+Type B: The initial system only gets activated if the held button was newly pressed during the latest clear/entry delay. 
+
+Type A has a lot more powerful, saving you a ton of button presses if used correctly. In some situations it can even save you from a top-out, since you can pre-rotate minos so that their spawn position isn't blocked. But it can also lead to accidental rotations if you keep a rotation button held for longer than you have to.
+Type B is a lot less intrusive since you have to be a lot more deliberate to use it.
+
+### Initial Holding
+Toggles initial holding.
+### Initial Rotation
+Toggles initial rotation.
 
 # Skin Editor
