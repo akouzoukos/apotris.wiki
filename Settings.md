@@ -117,8 +117,9 @@ Changes how diagonals are handled by the game. There are 3 options: OFF, SOFT, a
 ### Initial System
 Initial holding/rotation are settings which allow you to input those actions before the a mino spawns. This allows you to utilize time which would normally be wasted. There are two different systems you can pick: Type A and Type B.
 
-Type A: The initial system gets activated when a button is held when a piece spawns.
-Type B: The initial system only gets activated if the held button was newly pressed during the latest clear/entry delay. 
+**Type A:** The initial system gets activated when a button is held when a piece spawns.
+
+**Type B:** The initial system only gets activated if the held button was newly pressed during the latest clear/entry delay. 
 
 Type A can save you from a top-out, since you can pre-rotate minos so that their spawn position isn't blocked. But it can also lead to accidental rotations if you keep a rotation button held for longer than you have to.
 Type B is a lot less intrusive since you have to be a lot more deliberate to use it.
