@@ -120,7 +120,7 @@ Initial holding/rotation are settings which allow you to input those actions bef
 Type A: The initial system gets activated when a button is held when a piece spawns.
 Type B: The initial system only gets activated if the held button was newly pressed during the latest clear/entry delay. 
 
-Type A has a lot more powerful, saving you a ton of button presses if used correctly. In some situations it can even save you from a top-out, since you can pre-rotate minos so that their spawn position isn't blocked. But it can also lead to accidental rotations if you keep a rotation button held for longer than you have to.
+Type A can save you from a top-out, since you can pre-rotate minos so that their spawn position isn't blocked. But it can also lead to accidental rotations if you keep a rotation button held for longer than you have to.
 Type B is a lot less intrusive since you have to be a lot more deliberate to use it.
 
 ### Initial Holding
