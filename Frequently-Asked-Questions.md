@@ -1,3 +1,7 @@
+## If your question isn't covered here
+
+Feel free to ask any other questions in the [Apotris Discord](https://discord.gg/jQnxmXS7tr) server!
+
 ## What's the best way to play?
 
 ### **On actual hardware**
