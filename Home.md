@@ -5,5 +5,4 @@ The wiki is still under construction. If you have any questions about the game, 
 - [[Modes]]
 - [[Mechanics]]
 - [[Settings]]
-- [[Misc]]
 - [[FAQ]]
