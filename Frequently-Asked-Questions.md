@@ -23,7 +23,8 @@ The main things to consider when choosing which emulator to use are:
 - Input lag. The more input lag, the slower you play, so it's important to minimize it. 
 
 On PC there are 2 great choices, NanoBoyAdvance and mGBA through RetroArch. NanoBoyAdvance is one of the most accurate emulators out there and has very little input lag. I recommended going through the settings and disabling the visual effects it has on by default which seek to emulate the looks of unlit GBAs. mGBA is another great emulator though it has significant input lag. As such it's recommended to use it through RetroArch, which offers a few latency reducing options. Setting "Hard GPU Sync" to on and "Hard GPU Sync Frames" to 0 can help a lot with latency.
-If playing on PC, I also recommend going into the Apotris' Settings > Handling and setting "Directional Delay" to ON 
+If playing on PC, I also recommend going into the Apotris' Settings > Handling and setting "Directional Delay" to ON.
+
 On handheld (non-android) emulation devices like the Miyoo Mini, mGBA should be good enough. 
 
 On Android, input lag seems to be inescapable. mGBA through RetroArch is still an option, though it isn't as great of an option as on other platforms. Some GBA.emu might be a good option, but I haven't tried it myself.
