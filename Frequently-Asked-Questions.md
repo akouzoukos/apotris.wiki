@@ -1,0 +1,25 @@
+## What's the best way to play?
+
+### **On actual hardware**
+
+Either:
+- Put the game's ROM on a flashcard
+- Write the ROM to a flash-able cartridge using a GBxCart RW, GB Operator or an NDS lite
+
+Flash-able cartridges often lack SRAM (memory for saves) in which case Apotris uses flash saves (writing the save to ROM). Flash saves are a bit slower and there's no easy way to keep your save if you want to update to a new version of the game.
+
+The best GBA iteration to play on is the GBA SP AGS 101 (in my opinion). It has an amazing screen and a very accurate d-pad. A modded GBA SP with an IPS screen is also another great option. Playing on the GBA SP AGS 001 is okay though the screen is quite lacking. Normal GBA's (AGB) are a bit tough to play on because of the lacking d-pad and unlit screen (if unmodded). An option I didn't rank was playing on the Gameboy Micro since I don't have any experience with it myself, though a few people in the community play on it with no issues. 
+
+### **Using an emulator**
+
+You can play Apotris on virtually anything, as long as it can run a GBA emulator. 
+
+The main things to consider when choosing which emulator to use are:
+- Accuracy of the emulation. Most emulators are accurate enough to run Apotris fine, but they can sometimes introduce bugs which aren't present on other versions (or on hardware).
+- Input lag. The more input lag, the slower you play, so it's important to minimize it. 
+
+On PC there are 2 great choices, NanoBoyAdvance and mGBA through RetroArch. NanoBoyAdvance is one of the most accurate emulators out there and has very little input lag. I recommended going through the settings and disabling the visual effects it has on by default which seek to emulate the looks of unlit GBAs. mGBA is another great emulator though it has significant input lag. As such it's recommended to use it through RetroArch, which offers a few latency reducing options. Setting "Hard GPU Sync" to on and "Hard GPU Sync Frames" to 0 can help a lot with latency.
+If playing on PC, I also recommend going into the Apotris' Settings > Handling and setting "Directional Delay" to ON 
+On handheld (non-android) emulation devices like the Miyoo Mini, mGBA should be good enough. 
+
+On Android, input lag seems to be inescapable. mGBA through RetroArch is still an option, though it isn't as great of an option as on other platforms. Some GBA.emu might be a good option, but I haven't tried it myself.
