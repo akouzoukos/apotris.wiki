@@ -123,7 +123,7 @@ Allows you to enter a sub-menu where you can enable or disable specific songs. W
 ![controls](https://user-images.githubusercontent.com/46427677/220636546-20d5df8d-05c4-4ba2-858d-0d0cfdcb4a8a.png)
 
 ### Key Bindings
-Here you can change the button bound to each action in the game. The actions are listed on the left, with the corresponding button on the right. Pressing A will make the game wait for the next button press, binding that button to the selected action. Pressing START will cancel the rebinding, and as such the START key can't be bound to actions. The same button can't be bound to more than one action.
+Here you can change the button bound to each action in the game. The actions are listed on the left, with the corresponding button on the right. Pressing A will make the game wait for the next button press, binding that button to the selected action. Pressing 'START' will cancel the rebinding, and as such the 'START' key can't be bound to actions. The same button can't be bound to more than one action.
 
 ![rebind](https://user-images.githubusercontent.com/46427677/220637061-1d5d5252-156c-4e9a-bc6a-d1c976e95565.gif)
 
