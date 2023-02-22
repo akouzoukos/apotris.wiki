@@ -198,3 +198,7 @@ Toggles initial holding.
 Toggles initial rotation.
 
 # Skin Editor
+The Skin Editor allows you to create your own custom skins (up to 5 in total). You can use them in the game by setting the skin option to C5-C1 in the graphics settings (press 'Left' on the d-pad until you reach them). 
+
+![editor_selector](https://user-images.githubusercontent.com/46427677/220638287-600fb79c-acb3-439b-8a0a-7e2f5d9dd3fe.png)
+
