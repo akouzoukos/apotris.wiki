@@ -1,16 +1,36 @@
 # Graphics
 ### Toggle Options
 Pressing the 'R' button while in the Graphics sub-menu hides/shows the option text so you can preview your changes. You can still navigate through and change all the options even while they are hidden.
+
+![toggle](https://user-images.githubusercontent.com/46427677/220602317-09e255e6-2131-4baf-9376-114f4e16ef6f.gif)
+
 ### Background
-Allows you to enter a sub-menu to tweak the **background gradient**. Enter the menu by pressing 'A'. You are presented with 3 number displays (going from 0 to 31) that show the red green and blue values of the color used at the top of the gradient. You can move between them by pressing 'Left' or 'Right' on the d-pad, and change them by pressing 'Up' or 'Down'. Setting all values to 0 makes the background completely black. Exit by pressing 'B'.
+Allows you to enter a sub-menu to tweak the **background gradient**. Enter the menu by pressing 'A'. You are presented with 3 number displays (going from 0 to 31) that show the red green and blue values of the color used at the top of the gradient. You can move between them by pressing 'Left' or 'Right' on the d-pad, and change them by pressing 'Up' or 'Down'. Setting all values to 0 makes the background completely black. Exit by pressing 
+'B'.
+
+![gradient](https://user-images.githubusercontent.com/46427677/220602600-8b3a35e4-e892-4d4f-a227-4f5e68c58987.gif)
+
 ### Grid
 Changes the look of the grid behind the board.
+
+![grid](https://user-images.githubusercontent.com/46427677/220605030-d1ffb4b1-ca12-4693-8dbb-727a25adfc2a.gif)
+
 ### Skin
 Changes the look of the tetro**mino**s. The options from left to right are: C5 - C1, 1 - 14. The skins that have C in the name are the **C**ustom skins made using the Skin Editor. Skins 12-14 are connected skins, meaning that the texture of each block inside a mino is connected.
+
+![skin](https://user-images.githubusercontent.com/46427677/220605149-e6c5ad77-8ced-43fc-a99f-3a91b22a38da.gif)
+
+
 ### Ghost Piece
 Changes the look of the ghost piece (a shadow that shows where the current mino will drop). Option 5 disables the ghost piece all-together.
+
+![ghost_piece](https://user-images.githubusercontent.com/46427677/220605180-fc9abac1-73b5-4b1a-b119-16f2867eeab1.gif)
+
 ### Frame Color
 Changes the color used for the frame of the board, next and previews. Colors 1-7 use the same colors as the 7 minos, and color 8 is white.
+
+![frame](https://user-images.githubusercontent.com/46427677/220605242-a4533a94-e847-4618-a6cf-aed4ac46cb0e.gif)
+
 ### Palette
 The palette is the color "theme" used.
 Number | Description
@@ -25,24 +45,54 @@ Number | Description
 
 The 4th palette has a special feature. If the current mode features Levels, the color scheme changes for each one, looping through 10 different schemes. Otherwise, the color scheme is chosen randomly from the 10 schemes and changes when a run (re)starts.
 
+![palette](https://user-images.githubusercontent.com/46427677/220605298-0e4566f8-7f8f-440b-ae10-e7a11fb641b6.gif)
+
 ### Block Edges
 Toggles a white outline around stacked minos.
+
+![block_edges](https://user-images.githubusercontent.com/46427677/220605388-d99a6ca0-6c96-4905-9119-2f86af30e43f.gif)
+
 ### Light Mode
 Toggles between light and dark modes (dark being the default). In light mode, text is black and backgrounds are off-white. The background gradient remains unchanged unless set to black (0 0 0). Light mode is recommended for non-backlit screens.
+
+![light_mode](https://user-images.githubusercontent.com/46427677/220605429-d75f2db7-0f49-463b-8f5c-6610b2b10041.gif)
+
+![light_mode2](https://user-images.githubusercontent.com/46427677/220605435-7a7189d0-6c8a-4345-b0c6-0dedc25a519a.gif)
+
 ### Board Effects
 Toggles the board effects that happen when placing a piece or clearing lines.
+
+![board_effects](https://user-images.githubusercontent.com/46427677/220605496-812d2e07-e468-4cd7-a1e9-c9571119708d.gif)
+
 ### Clear Style
 Changes how the lines that are getting cleared look.
+
+![clear_style](https://user-images.githubusercontent.com/46427677/220605520-22317f00-520c-4adc-8bcc-3c5092b6db63.gif)
+
 ### Place Effect
 Toggles the ripple effect around pieces that were just placed.
+
+![place_effect](https://user-images.githubusercontent.com/46427677/220605562-9d107862-b507-4a15-985d-365e3d73058f.gif)
+
 ### Screen Shake
 Adjusts the screen shake amount, going from 0-100%.
+
+![shake](https://user-images.githubusercontent.com/46427677/220605597-d01426fc-f5a9-4e4e-bb79-70c40b052856.gif)
+
 ### Clear Text
 Toggles the text that appears in front of the board when clearing lines.
+
+![clear_text](https://user-images.githubusercontent.com/46427677/220605617-df04ffa5-5900-4ccb-9b91-6b8207900bcb.gif)
+
 ### Previews
 Changes the number of previews which show the up-coming minos. Ranges from 1 to 5.
+
+![previews](https://user-images.githubusercontent.com/46427677/220605645-c0ca258b-94db-4d51-839e-c6a043edb053.gif)
+
 ### Reset Graphics
 Pressing the 'Select' button resets graphics options to their default values.
+
+![reset](https://user-images.githubusercontent.com/46427677/220605713-7cb43f6c-f866-43f9-bc53-689c9ce1f75f.gif)
 
 # Audio
 ### Music
