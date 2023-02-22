@@ -1,8 +1,15 @@
+The settings menu has 5 sub-menus, and also features your total playtime in the hours:minutes format.
+
+![settings](https://user-images.githubusercontent.com/46427677/220607171-f5c26e8d-5b80-447f-88fb-7a154293ac69.gif)
+
+After tweaking your settings, you have to press 'A' while having "SAVE" selected for your changes to be saved (pressing 'START' twice also works). This also means that if you want to revert your current changes, you can simply exit the settings menu by pressing 'B'.
+
 # Graphics
 ### Toggle Options
 Pressing the 'R' button while in the Graphics sub-menu hides/shows the option text so you can preview your changes. You can still navigate through and change all the options even while they are hidden.
 
 ![toggle](https://user-images.githubusercontent.com/46427677/220602317-09e255e6-2131-4baf-9376-114f4e16ef6f.gif)
+
 
 ### Background
 Allows you to enter a sub-menu to tweak the **background gradient**. Enter the menu by pressing 'A'. You are presented with 3 number displays (going from 0 to 31) that show the red green and blue values of the color used at the top of the gradient. You can move between them by pressing 'Left' or 'Right' on the d-pad, and change them by pressing 'Up' or 'Down'. Setting all values to 0 makes the background completely black. Exit by pressing 
@@ -95,6 +102,9 @@ Pressing the 'Select' button resets graphics options to their default values.
 ![reset](https://user-images.githubusercontent.com/46427677/220605713-7cb43f6c-f866-43f9-bc53-689c9ce1f75f.gif)
 
 # Audio
+
+![audio](https://user-images.githubusercontent.com/46427677/220636086-8416d672-84b3-43a5-8a08-320c65985a4d.png)
+
 ### Music
 Adjusts the volume of the music, going from 0 to 10.
 ### SFX
@@ -106,9 +116,17 @@ Toggles between 'Cycle' and 'Loop' options, which change what happens after a so
 ### Song List
 Allows you to enter a sub-menu where you can enable or disable specific songs. While having a song selected, that song also plays. You can have only menu songs on if you don't want music during games, or disable all but one song so that you can listen to your favorite song each time.
 
+![song_list](https://user-images.githubusercontent.com/46427677/220636306-f2530458-f448-46b2-ab19-eb2c25e01e76.gif)
+
 # Controls
+
+![controls](https://user-images.githubusercontent.com/46427677/220636546-20d5df8d-05c4-4ba2-858d-0d0cfdcb4a8a.png)
+
 ### Key Bindings
 Here you can change the button bound to each action in the game. The actions are listed on the left, with the corresponding button on the right. Pressing A will make the game wait for the next button press, binding that button to the selected action. Pressing START will cancel the rebinding, and as such the START key can't be bound to actions. The same button can't be bound to more than one action.
+
+![rebind](https://user-images.githubusercontent.com/46427677/220637061-1d5d5252-156c-4e9a-bc6a-d1c976e95565.gif)
+
 ### A+B to Hold
 Toggles the ability to hold by pressing the A and B buttons at the same time. Useful for devices with limited or hard to reach buttons.
 ### Quick Reset
