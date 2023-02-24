@@ -202,3 +202,22 @@ The Skin Editor allows you to create your own custom skins (up to 5 in total). Y
 
 ![editor_selector](https://user-images.githubusercontent.com/46427677/220638287-600fb79c-acb3-439b-8a0a-7e2f5d9dd3fe.png)
 
+Pressing 'A' while having a slot selected opens up the Skin Editor.
+
+![editor](https://user-images.githubusercontent.com/46427677/221246381-d63d1c23-308b-4d00-a303-28d74fe55faa.png)
+
+In the center, the skin is displayed along the cursor which is used to edit it. You can move the cursor using the d-pad. On the right, all 7 minos are shown using the current skin so you can see what your changes look like. On the left are the tools that you can use to edit the skin. To change tools, hold 'R' and press 'Up' or 'Down' on the d-pad. To use the current tool at the location of the cursor, press 'A'. On the upper-left corner you can see the palette, which has 6 colors that can be used to draw (including transparent "color"), and a white square around the currently selected color. To change the selected color, hold 'R' and press 'Left' or 'Right' on the d-pad. It's also possible to change the current palette option to see what your skin looks like with all the palettes. Simply hold 'L' and press 'Up' or 'Down' to cycle to through the palettes. 
+
+Pressing 'B' reverses the previous change (this doesn't exactly work as an undo which means that reversing a bucket tool action can have unintuitive results).
+
+If you press and hold 'A' the current tool will be used every time the cursor moves. 
+
+The skin editor also lets you change how the small versions of the minos look (used for hold and previews). To toggle between editing the main skin and the "small" skin, hold 'L' and press 'Left' or 'Right'.
+
+![editor_mini](https://user-images.githubusercontent.com/46427677/221246431-b5a375b6-a622-4d44-8daf-8a465f0531c2.png)
+
+You can press 'Select' at anytime while in the editor to view all key bindings.
+
+You have 3 tools at your disposal; the paint brush, the eraser and the bucket tool. The paint brush draws 1 pixel at a time, the eraser makes the pixel transparent and the bucket fills all connected pixels that share the same color. 
+
+Pressing 'Start' returns you to the slot selection screen.
