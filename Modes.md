@@ -67,6 +67,8 @@ Perfect Clear B2B Quad | 3200 × level
 #### Zone
 Marathon mode also features the **Zone** sub-mode. In this sub-mode you gain the ability to enter Zone by expending meter. During Zone, completed lines don't get immediately cleared and they instead get moved to the bottom of the stack. Zone ends when the meter runs out with a full meter lasting 20 seconds, after which all completed lines get cleared at once potentially yielding clears larger than quads. You gain zone meter by clearing lines, 32 being needed to fill the meter to full. You can activate Zone if you have filled the meter to at least 1/4 full.
 
+During zone line clears award 2x the score. If zone was activated when the zone meter was full, this bonus goes up to 3x.
+
 ### Sprint
 Clear lines as fast as possible to reach the goal. 
 
