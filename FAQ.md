@@ -33,4 +33,4 @@ If playing on PC, I also recommend going into the Apotris' Settings > Handling a
 
 On handheld (non-android) emulation devices like the Miyoo Mini, mGBA should be good enough. gpSP is also an option if the former isn't available or doesn't run great but it is very lackluster.
 
-On Android, input lag seems to be inescapable. mGBA through RetroArch is still an option, though it isn't as great of an option as on other platforms. Some GBA.emu might be a good option, but I haven't tried it myself.
+On Android, input lag seems to be inescapable. mGBA through RetroArch is still an option, though it isn't as great of an option as on other platforms. Some say GBA.emu might be a good option, but I haven't tried it myself.
