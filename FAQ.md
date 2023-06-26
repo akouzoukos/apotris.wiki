@@ -9,7 +9,7 @@ The source code was taken down by Tetris Holding LLC through DMCA on 2023/2/10. 
 The game's itch.io page was taken down by Tetris Holding LLC through DMCA on 2023/5/5. You can read the DMCA notice [here](https://itch.io/takedowns/1499978).
 
 ## Why is the game called "Apotris"?
-The game started as a 1-2 week project that I made for myself to play, so I didn't put much thought into the name when I came up with it. The 'Apo' part comes from my first name, and -tris is there for obvious reasons. The first time I shared the game I didn't think it would get much attention so I lazily kept the name, and then it just stuck!
+The game started as a 1-2 week project that I made for myself to play, so I didn't put much thought into the name when I came up with it. The 'Apo' part comes from my first name, and 'tris' is there for obvious reasons. The first time I shared the game I didn't think it would get much attention so I lazily kept the name, and then it just stuck!
 
 ## What's the best way to play?
 
