@@ -111,7 +111,7 @@ Get the highest score possible in 2 minutes while the speed gets faster.
 This mode doesn't have any goal options and is made as close to Tetr.io's Blitz mode as possible. While quite similar to the Ultra mode, the increasing level and speed don't allow for the same strategies which changes the gameplay up quite a bit.
 
 ### Combo
-Achieve the longest combo possible while playing in a 4-wide well.
+Achieve the longest combo possible while playing in a 4-wide well. The game ends when you break a combo.
 
 ### Survival
 Survive as long as you can while garbage line steadily rise from the bottom.
@@ -121,7 +121,7 @@ There are 3 different difficulty options for this mode:
 * Medium
 * Hard
 
-The only thing that the difficulty affects is how often new garbage lines are generated.
+The difficulty affects how often new garbage lines are generated.
 
 Option | Rate
 -------|------
