@@ -3,7 +3,9 @@ These are some features that I have in mind for future versions and that aren't 
 * Background Art
   * Scenic pixel art backgrounds to be used in-game in place of the gradient backgrounds.
 * In-game Wiki
+* In-game Achievements
 * Connected Skin Editor
+* Cloud saves
 * PC (Online) Multiplayer
   * Possible 2 Board layout to replace the tiny GBA opponent board (requires massive reformatting)
 * PC Online Leaderboards
@@ -13,10 +15,8 @@ These are some features that I have in mind for future versions and that aren't 
   * Swap GBA saves using the link cable. Maybe exchange high-scores too?
 * GBA Single cart multiplayer
 * Tiny Clear Text (using the 3x5 font)
-* In-game Achievements
 * Pre-built map modes
   * Spin training?
   * Puzzle Mode/Perfect Clear trainer?
-* Cloud saves
 * Timed Section Mode? (inspired by TGM-ACE)
 * Swappable SFX packs
