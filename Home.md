@@ -6,3 +6,4 @@ The wiki is still under construction. If you have any questions about the game, 
 - [[Mechanics]]
 - [[Settings]]
 - [[FAQ]]
+- [[Planned Features]]
