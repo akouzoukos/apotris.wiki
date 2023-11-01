@@ -19,3 +19,4 @@ These are some features that I have in mind for future versions and that aren't 
   * Puzzle Mode/Perfect Clear trainer?
 * Cloud saves
 * Timed Section Mode? (inspired by TGM-ACE)
+* Swappable SFX packs
