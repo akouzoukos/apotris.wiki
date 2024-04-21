@@ -2,9 +2,6 @@
 
 Feel free to ask any other questions in the [Apotris Discord](https://discord.gg/jQnxmXS7tr) server!
 
-## Where is the source code?
-The source code was taken down by Tetris Holding LLC through DMCA on 2023/2/10. You can read the DMCA notice [here](https://github.com/github/dmca/blob/master/2023/02/2023-02-10-tetris.md). The game is meant to be open source so the code will surely be released again in the future.
-
 ## Where is the itch.io page?
 The game's itch.io page was taken down by Tetris Holding LLC through DMCA on 2023/5/5. You can read the DMCA notice [here](https://itch.io/takedowns/1499978).
 
