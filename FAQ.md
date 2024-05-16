@@ -41,3 +41,57 @@ If playing on PC, I also recommend going into the Apotris' Settings > Handling a
 On handheld (non-android) emulation devices like the Miyoo Mini, mGBA should be good enough. gpSP is also an option if the former isn't available or doesn't run great but it is very lackluster.
 
 On Android, input lag seems to be inescapable. mGBA through RetroArch is still an option, though it isn't as great of an option as on other platforms. Some say GBA.emu might be a good option, but I haven't tried it myself.
+
+
+
+## Custom Cartridges
+
+> [!Note] 
+> This article is under development and in incomplete state.
+> Temporarily, please navigate to the Discord server for the [source](https://discord.com/channels/1025109253867974740/1239645132093919282/1240223982268055604) material.
+
+
+### Page status
+- [x] Sourcing
+- [ ] Flashing
+- [ ] Testing
+- [ ] Shelling
+- [ ] Labelling
+- [ ] Note on donation/licensing
+
+This section expands upon the previous heading where using actual hardware was described. The following is aimed at beginners and in doing so will provide a more detailed approach.
+
+The three main steps to this are:
+1. Sourcing the donor cart.
+2. Flashing the donor cart.
+3. Testing the donor cart.
+
+However, this section was also cover the optional:
+
+4. Shelling the custom cart.
+5. Labelling the custom cart.
+
+
+### Sourcing the donor cart
+In order to be compatible with Apotris, bootleg carts **must**:
+* Not use EEPROM, most carts use SRAM or FRAM which will work. You can check a game's save type [here](https://github.com/mamedev/mame/blob/master/hash/gba.xml). Apotris will use batteryless saving if necessary.
+* Have a minimum capacity of 4MB. You can check a cart's size by its [chip](https://flashcartdb.com). 
+
+For a simple solution, ["Yugioh Masters Edition" aka "Yugioh Double Pack" (SONGFINN Official Store)](https://www.aliexpress.com/item/4000090752707.html) has been verified to work.
+
+> [!WARNING]
+> It's very likely that bootleg information is not up-to-date, producers often change parts (flash ROM, save RAM, battery) due to availability and cost.
+
+
+### Flashing the donor cart
+Tools needed:
+* Tri-wing screwdriver
+* Voltmeter (multimeter)
+* Cart flasher (I use GBxCart RW from InsideGadgets)
+
+
+
+
+### Labelling the custom cart
+Tools needed:
+* Solution for removing sticker residue (if reusing the donor shell).
