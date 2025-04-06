@@ -87,10 +87,7 @@ For a simple solution, ["Yugioh Masters Edition" aka "Yugioh Double Pack" (SONGF
 Tools needed:
 * Tri-wing screwdriver
 * Voltmeter (multimeter)
-* Cart flasher (I use GBxCart RW from InsideGadgets)
-
-
-
+* Cart flasher (I use GBxCart RW from InsideGadgets), or DS (lite) with a Slot 1 flashcart and https://github.com/HonkeyKong/NDS_GBAFlasher
 
 ### Labelling the custom cart
 Tools needed:
