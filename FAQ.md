@@ -15,8 +15,6 @@ Since version 4.0, Apotris has native ports for Windows, MacOS, Linux, Web and N
 
 Mobile platforms do not have native ports yet, and the Web port does not yet support mobile platforms; to play on mobile you still need an emulator.
 
-PC and web ports do not yet support using a controller.
-
 ### **On actual hardware**
 
 Either:
